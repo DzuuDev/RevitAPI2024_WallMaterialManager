@@ -3,32 +3,32 @@
   "WorkspaceRootPath": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\revitwallmaterialmanager\\command\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|solutionrelative:revitwallmaterialmanager\\command\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\revitwallmaterialmanager\\ui\\formsetcompoundstructurefinish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|solutionrelative:revitwallmaterialmanager\\ui\\formsetcompoundstructurefinish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\revitwallmaterialmanager\\utils\\common.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\revitwallmaterialmanager\\ui\\formsetcompoundstructurefinish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|solutionrelative:revitwallmaterialmanager\\ui\\formsetcompoundstructurefinish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|d:\\my_project_demo\\revitwallmaterialmanager\\revitwallmaterialmanager\\utils\\common.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|solutionrelative:revitwallmaterialmanager\\utils\\common.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|d:\\my_project_demo\\revitwallmaterialmanager\\revitwallmaterialmanager\\ui\\formsetcompoundstructurefinish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|solutionrelative:revitwallmaterialmanager\\ui\\formsetcompoundstructurefinish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\revitwallmaterialmanager\\ui\\formsetcompoundstructurecore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|solutionrelative:revitwallmaterialmanager\\ui\\formsetcompoundstructurecore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\revitwallmaterialmanager\\command\\wallmaterialmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|solutionrelative:revitwallmaterialmanager\\command\\wallmaterialmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\revitwallmaterialmanager\\ui\\formsetcompoundstructurecore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|solutionrelative:revitwallmaterialmanager\\ui\\formsetcompoundstructurecore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\revitwallmaterialmanager\\ui\\formsetcompoundstructurefinish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|solutionrelative:revitwallmaterialmanager\\ui\\formsetcompoundstructurefinish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\revitwallmaterialmanager\\wallsetter\\setcompoundstructurefinish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|solutionrelative:revitwallmaterialmanager\\wallsetter\\setcompoundstructurefinish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\revitwallmaterialmanager\\ui\\formsetcompoundstructurecore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|solutionrelative:revitwallmaterialmanager\\ui\\formsetcompoundstructurecore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1ABC686D-6F06-828C-2992-213CE61EFBE2}|RevitWallMaterialManager\\RevitWallMaterialManager.csproj|D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\revitwallmaterialmanager\\ui\\formsetcompoundstructurecore.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -54,7 +54,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 11,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,7 +62,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "FormSetCompoundStructureCore.cs [Design]",
               "DocumentMoniker": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\UI\\FormSetCompoundStructureCore.cs",
               "RelativeDocumentMoniker": "RevitWallMaterialManager\\UI\\FormSetCompoundStructureCore.cs",
@@ -86,7 +86,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "SetCompoundStructureFinish.cs",
               "DocumentMoniker": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\WallSetter\\SetCompoundStructureFinish.cs",
               "RelativeDocumentMoniker": "RevitWallMaterialManager\\WallSetter\\SetCompoundStructureFinish.cs",
@@ -104,19 +104,19 @@
               "RelativeDocumentMoniker": "RevitWallMaterialManager\\UI\\FormSetCompoundStructureCore.Designer.cs",
               "ToolTip": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\UI\\FormSetCompoundStructureCore.Designer.cs",
               "RelativeToolTip": "RevitWallMaterialManager\\UI\\FormSetCompoundStructureCore.Designer.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAACBrwBYAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAABRwBYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-04T08:05:16.022Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "FormSetCompoundStructureFinish.cs",
               "DocumentMoniker": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\UI\\FormSetCompoundStructureFinish.cs",
               "RelativeDocumentMoniker": "RevitWallMaterialManager\\UI\\FormSetCompoundStructureFinish.cs",
               "ToolTip": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\UI\\FormSetCompoundStructureFinish.cs",
               "RelativeToolTip": "RevitWallMaterialManager\\UI\\FormSetCompoundStructureFinish.cs",
-              "ViewState": "AgIAAGoAAAAAAAAAAABRwG0AAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAQwHgAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-04T07:25:18.002Z",
               "EditorCaption": ""
@@ -147,32 +147,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Common.cs",
               "DocumentMoniker": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\Utils\\Common.cs",
               "RelativeDocumentMoniker": "RevitWallMaterialManager\\Utils\\Common.cs",
               "ToolTip": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\Utils\\Common.cs",
               "RelativeToolTip": "RevitWallMaterialManager\\Utils\\Common.cs",
-              "ViewState": "AgIAANUBAAAAAAAAAAAwwO8BAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAANsBAAAAAAAAAAAgwOoBAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-04T04:16:16.782Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "FormSetCompoundStructureCore.cs",
               "DocumentMoniker": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\UI\\FormSetCompoundStructureCore.cs",
               "RelativeDocumentMoniker": "RevitWallMaterialManager\\UI\\FormSetCompoundStructureCore.cs",
               "ToolTip": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\UI\\FormSetCompoundStructureCore.cs",
               "RelativeToolTip": "RevitWallMaterialManager\\UI\\FormSetCompoundStructureCore.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAAAPoAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAN8AAAAAAAAAAIA2wPIAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-04T06:32:08.754Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "FormSetCompoundStructureFinish.cs [Design]",
               "DocumentMoniker": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\UI\\FormSetCompoundStructureFinish.cs",
               "RelativeDocumentMoniker": "RevitWallMaterialManager\\UI\\FormSetCompoundStructureFinish.cs",
@@ -184,16 +184,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Command.cs",
-              "DocumentMoniker": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\Command\\Command.cs",
-              "RelativeDocumentMoniker": "RevitWallMaterialManager\\Command\\Command.cs",
-              "ToolTip": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\Command\\Command.cs",
-              "RelativeToolTip": "RevitWallMaterialManager\\Command\\Command.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAowCgAAABPAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "WallMaterialManager.cs",
+              "DocumentMoniker": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\Command\\WallMaterialManager.cs",
+              "RelativeDocumentMoniker": "RevitWallMaterialManager\\Command\\WallMaterialManager.cs",
+              "ToolTip": "D:\\MY_PROJECT_DEMO\\RevitWallMaterialManager\\RevitWallMaterialManager\\Command\\WallMaterialManager.cs",
+              "RelativeToolTip": "RevitWallMaterialManager\\Command\\WallMaterialManager.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAowEAAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-04T02:47:01.326Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-04T02:47:01.326Z"
             }
           ]
         }

@@ -17,7 +17,7 @@ using View = Autodesk.Revit.DB.View;
 namespace RevitWallMaterialManager.Command
 {
     [Transaction(TransactionMode.Manual)]
-    public class Command : IExternalCommand
+    public class WallMaterialManager : IExternalCommand
     {
         public Result Execute(ExternalCommandData commandData, ref string message, ElementSet elements)
         {
@@ -37,9 +37,22 @@ namespace RevitWallMaterialManager.Command
                 // Nếu không phải 3D view, thông báo cho user
                 if (view3DPreview == null)
                 {
-                    TaskDialog.Show("Thông báo",
-                        "Preview 3D chỉ khả dụng khi đang ở chế độ View3D.\n" +
-                        "Vui lòng chuyển sang một View3D để xem preview.");
+                    TaskDialog td = new TaskDialog("Thông báo");
+                    td.MainInstruction = "Preview 3D chỉ khả dụng khi đang ở chế độ View3D.";
+                    td.MainContent = "Bạn có muốn tiếp tục mà không có preview 3D không?";
+                    td.CommonButtons = TaskDialogCommonButtons.Yes | TaskDialogCommonButtons.No;
+                    td.DefaultButton = TaskDialogResult.Yes;
+
+                    TaskDialogResult result = td.Show();
+
+                    if (result == TaskDialogResult.No)
+                    {
+                        // User chọn "Không" => hủy lệnh
+                        return Result.Cancelled;
+                    }
+
+                    // User chọn "Yes" => tiếp tục
+                    view3DPreview = null; // hoặc giữ nguyên null
                 }
 
                 List<Wall> walls = Common.GetAllWalls(doc);

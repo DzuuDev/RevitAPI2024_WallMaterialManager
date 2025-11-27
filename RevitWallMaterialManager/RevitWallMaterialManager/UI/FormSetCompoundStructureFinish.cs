@@ -97,19 +97,20 @@ namespace RevitWallMaterialManager.UI
 
             var selectedFinish = _listWallFinish[selectedIndex];
             var layers = selectedFinish.Layers;
+            //Setup preview3d
             if (previewControl != null)
             {
-                flLayoutPanelpreview3d.Controls.Remove(_ElementHost);
+                panel3DPreview.Controls.Remove(_ElementHost);
                 previewControl.Dispose();
                 previewControl = null;
             }
             previewControl = Common.getPreview3dWall(_doc, _view3DPreview, selectedFinish);
-            _ElementHost = new System.Windows.Forms.Integration.ElementHost();
+            _ElementHost = new ElementHost();
             _ElementHost.Child = previewControl;
+            _ElementHost.Dock = DockStyle.Fill;
             _ElementHost.AutoSize = false;
-            _ElementHost.Size = new Size(227 - 10, 220 - 10);
-            flLayoutPanelpreview3d.Dock = DockStyle.Top;
-            flLayoutPanelpreview3d.Controls.Add(_ElementHost);
+            panel3DPreview.Controls.Clear();
+            panel3DPreview.Controls.Add(_ElementHost);
 
             // Lấy core boundary từ CompoundStructure
             var cs = selectedFinish.Wall.WallType.GetCompoundStructure();

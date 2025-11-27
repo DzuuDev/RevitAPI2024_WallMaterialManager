@@ -469,15 +469,13 @@ namespace RevitWallMaterialManager.Utils
 
         public static PreviewControl getPreview3dWall(Document _doc, View3D view3DPreview, SetCompoundStructureFinish selectedFinish)
         {
-            // Khai báo previewControl ngoài try, gán mặc định null
             PreviewControl previewControl = null;
 
-            // Kiểm tra view3DPreview có null không
-            if (view3DPreview == null) return null;
+            if (view3DPreview == null || selectedFinish?.Wall == null)
+                return null;
 
             try
             {
-                // Tạo transaction cho việc duplicate view
                 using (Transaction trans = new Transaction(_doc, "Preview 3D for Wall"))
                 {
                     trans.Start();
@@ -488,11 +486,15 @@ namespace RevitWallMaterialManager.Utils
 
                     if (tempView3D != null)
                     {
-                        // Đặt tên cho view tạm thời
                         tempView3D.Name = "TempPreview_" + Guid.NewGuid().ToString();
 
-                        // Isolate wall trong view tạm thời
-                        tempView3D.IsolateElementsTemporary(new List<ElementId> { selectedFinish.Wall.Id });
+                        // Dùng Section Box quanh wall thay cho Isolate
+                        BoundingBoxXYZ bb = selectedFinish.Wall.get_BoundingBox(tempView3D);
+                        if (bb != null)
+                        {
+                            tempView3D.IsSectionBoxActive = true;
+                            tempView3D.SetSectionBox(bb);  // Revit 2024+
+                        }
 
                         // Tạo PreviewControl từ view tạm
                         previewControl = new PreviewControl(_doc, tempView3D.Id);
@@ -503,11 +505,10 @@ namespace RevitWallMaterialManager.Utils
             }
             catch (Exception ex)
             {
-                // Hiển thị lỗi để debug
                 TaskDialog.Show("Error", ex.Message);
             }
 
-            return previewControl; // luôn return được, có thể null nếu lỗi
+            return previewControl;
         }
     }
 }
